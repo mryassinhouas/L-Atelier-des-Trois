@@ -585,6 +585,7 @@ function animateValue(id, target){
     const val = start + (target-start)*(1-Math.pow(1-p,3));
     el.textContent = fmtMoney(val);
     if(p<1) requestAnimationFrame(step); else el.dataset.raw = target;
+    
   }
   requestAnimationFrame(step);
 }
